@@ -1,0 +1,72 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# --- Virtual environments ---
+venv/
+.venv/
+env/
+ENV/
+
+# --- IDE / editor ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Dataset (large binary files, do not commit) ---
+data/train/**
+data/valid/**
+data/test/**
+!data/train/.gitkeep
+!data/valid/.gitkeep
+!data/test/.gitkeep
+
+# --- Model artifacts ---
+saved_models/*.pth
+!saved_models/best_model_efficientnet_b0.pth
+saved_models/*.onnx
+saved_models/training_history.json
+
+# --- Outputs (generated, not source) ---
+outputs/confusion_matrix/*
+outputs/plots/*
+outputs/gradcam/*
+outputs/predictions/*
+!outputs/confusion_matrix/.gitkeep
+!outputs/plots/.gitkeep
+!outputs/gradcam/.gitkeep
+!outputs/predictions/.gitkeep
+
+# --- Logs ---
+logs/
+*.log
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+
+# --- Environment / secrets ---
+.env
+*.env.local

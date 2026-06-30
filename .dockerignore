@@ -1,0 +1,13 @@
+data/
+saved_models/
+outputs/
+logs/
+notebooks/
+scripts/
+.git/
+.gitignore
+__pycache__/
+*.pyc
+venv/
+.venv/
+README.md
